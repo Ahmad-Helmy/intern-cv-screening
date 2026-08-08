@@ -2,7 +2,7 @@ import Logo from "../../Atoms/Logo/Logo.tsx";
 import NavLink from "../../Atoms/Navlink/Navlink.tsx";
 import settings from "../../../assets/icons/settings.svg";
 import candidates from "../../../assets/icons/users.svg";
-import "./SideBar.css";
+import "./Sidebar.css";
 import Button from "../../Atoms/Buttons/Button.tsx";
 import signout from "../../../assets/icons/logout.svg";
 import { useAuth } from "../../../context/auth-context";
