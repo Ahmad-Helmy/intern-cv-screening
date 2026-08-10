@@ -1,0 +1,17 @@
+services:
+  icv-static:
+    build: .
+    image: intern-cv-fe
+    container_name: icv-app
+    ports:
+      - "5173:5173"
+
+  icv-live:
+    build: .
+    image: intern-cv-fe
+    container_name: icv-app
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - /app/node_modules
