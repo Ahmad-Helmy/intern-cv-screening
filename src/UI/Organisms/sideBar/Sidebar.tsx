@@ -12,7 +12,7 @@ function Sidebar() {
   return (
     <>
       <aside className="sidebar">
-        <div className="sidebar_top">
+        {/* <div className="sidebar_top"> */}
           <Logo type="sidebar" size="lg" />
 
           <nav className="sidebar_nav">
